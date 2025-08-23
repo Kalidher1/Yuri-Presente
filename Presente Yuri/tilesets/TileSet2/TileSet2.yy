@@ -1,0 +1,42 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"TileSet2",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":7,
+    "SerialiseWidth":9,
+    "TileCompressedData":[
+      -2,0,7,1,3,2,0,0,5,4,-9,0,3,10,0,11,-6,0,6,9,0,9,0,1,2,-12,0,6,24,25,0,26,27,28,-3,0,6,32,33,0,34,35,
+      36,-3,0,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"TileSet2",
+  "out_columns":8,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"tls_moveis",
+    "path":"sprites/tls_moveis/tls_moveis.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":32,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":32,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":64,
+}

@@ -1,0 +1,1 @@
+text = "OST por Vil Aprato\nResto por [rainbow][wave]Kiri[/rainbow]"

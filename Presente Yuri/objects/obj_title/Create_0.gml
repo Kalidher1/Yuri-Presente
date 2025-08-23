@@ -1,0 +1,1 @@
+text = "Profundezas da \n[fa_left][offset,-160,0]Mente"
